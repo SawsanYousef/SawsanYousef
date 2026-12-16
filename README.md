@@ -37,7 +37,7 @@ Through intensive industry-led internships, international labs, and technical mi
 ### 🧠 2. Computer Vision & Deep Learning (Advanced AI)
 * **[Object Detection YOLO Model](https://github.com/SawsanYousef/Object-Detection-YOLO-Model.git):** Implementing custom object detection and fine-tuning using the YOLO architecture for fast computer vision solutions.
 * **[Cassava Disease Classification (CNN)](https://github.com/SawsanYousef/uganda-cassava-disease-classifier.git):** Developed a PyTorch-based Deep Learning pipeline (ResNet-18) achieving a **98.59% accuracy** on unseen test data for plant disease segmentation.
-
+* **[End-to-End Sentiment Classification](https://github.com/SawsanYousef/end-to-end-sentiment-classification.git):** Built and deployed a complete NLP pipeline benchmarking classical ML against sequential deep learning architectures on unstructured text, serving live predictions via an interactive web interface.
 
 ### ⚙️ 3. Intelligent Enterprise Automation (RPA)
 * **[Enterprise Email & Web Automation Workflow](https://github.com/SawsanYousef/Enterprise-Email-Web-Automation-Workflow.git):** *RPA Capstone (Awarded 38.5/40).* Built an end-to-end Blue Prism automation integrating Outlook, Excel manipulation, secure Work Queues, and Chrome web scraping.
