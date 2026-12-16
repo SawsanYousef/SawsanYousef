@@ -61,7 +61,7 @@ My Technical Toolkit
 ---
 
 ## 🌱 Always Learning & Eager to Innovate
-I am deeply passionate about expanding my boundaries within advanced hardware, computer vision architectures, and the semiconductor domain. I thrive in challenging technical environments that demand analytical thinking and collaborative execution.
+I am deeply passionate about bridging the gap between industrial automation, intelligent control systems, and applied AI. I thrive in challenging engineering environments that demand analytical problem-solving, safety-critical precision, and collaborative execution—constantly expanding my expertise across PLC architectures, computer vision, and smart hardware integration.
 
 ## 📫 Let’s Connect
 - 🔗 **LinkedIn:** [www.linkedin.com/in/sawsan-yousef](https://www.linkedin.com/in/sawsan-yousef/)
