@@ -1,18 +1,21 @@
 # Hi, I'm Sawsan Yousef! 👋
 ### Mechatronics Engineer | Deep Learning & Intelligent Automation Specialist
 
-A results-driven Mechatronics Engineering graduate who bridges the gap between hardware logic, advanced artificial intelligence, and enterprise-level automation. I specialize in designing end-to-end intelligent systems, training deep learning topologies, and deploying automated workflows to optimize complex technical environments. 
+A results-driven Mechatronics Engineering graduate bridging hardware logic, advanced AI, and enterprise-level automation. I specialize in designing end-to-end intelligent systems, training deep learning topologies, and deploying automated workflows to optimize complex technical environments. 
 
-Through intensive industry-led internships, international labs, and technical milestones, I thrive on high learning agility and rigorous technical problem-solving.
+Through intensive industry-led internships, international labs, and technical milestones, I thrive on learning quickly and solving complex technical problems.
 
 ---
 
 ## 🛠️ My Technical Toolkit
 
-- **Programming & Scripting:** Python, Embedded C, Assembly Language, SQL.
-- **AI & Deep Learning Frameworks:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV.
-- **Data Engineering & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Tableau, Power BI.
-- **Embedded Systems & Simulation:** Arduino Uno, PIC Microcontrollers, Proteus ISIS, MPLAB IDE.
+My Technical Toolkit
+
+- **Industrial Automation & PLC Control:** Ladder Logic (LD), IEC 61131-3, SCADA / HMI Integration, I/O Mapping, Analogue Scaling (4–20 mA / 0–10 V), Functional Safety (ISO 13849-1), Cause-and-Effect Matrix (CEM), FDS & FAT Verification.
+- **Embedded Systems & Hardware:** Arduino Uno, Microcontrollers (PIC), Sensor Interfacing, Real-Time Control Loops, Circuit Simulation (Proteus ISIS).
+- **Programming & Industrial Languages:** Embedded C, Python, SQL, Assembly Language.
+- **AI, Computer Vision & Deep Learning:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, YOLO, NLP & Sentiment Analysis.
+- **Data Engineering & Analytics:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Tableau.
 - **Intelligent Automation (RPA):** Blue Prism (Certified Developer AD01), Process & Object Design, Logic Optimization.
 
 ---
