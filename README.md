@@ -51,7 +51,7 @@ Interfacing, Control Systems, Industrial Automation, Proteus Simulation, MPLAB I
 ---
 
 ## 💼 Industry Internships & Experience
-- 🧠 **AI Engineer Intern** | *Dalil Information Technology – Jordan (Nov 2026 – Present)*
+- 🧠 **AI Engineer Intern** | *Dalil Information Technology – Jordan (Nov 2026 – Present)*                                                          
   Developing and deploying applied AI models, intelligent automation workflows, and deep learning solutions for real-world business and technical applications.
 - 🤖 **RPA Developer Intern** | *Cyborg Automation Hub – Jordan (Aug 2025 – Nov 2025)*  
   Designed scalable process flows and structured logic adhering to PDD/SDD technical standards.
