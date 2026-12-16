@@ -23,7 +23,6 @@ Interfacing, Control Systems, Industrial Automation, Proteus Simulation, MPLAB I
 ## 🎯 Certifications & Milestones
 
 - 🏅 **Blue Prism Certified Developer (AD01)** | *Enterprise RPA Credential (Scored 85%)*
-- 🧠 **Deep Learning Fundamentals Lab** | *WorldQuant University (In Progress)*
 - 🖼️ **Computer Vision Lab** | *WorldQuant University*
 - 📊 **Applied Data Science Lab** | *WorldQuant University*
 - 🚀 **IBM Data Science Professional Certificate** | *Coursera / IBM*
