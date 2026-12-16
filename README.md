@@ -11,8 +11,8 @@ Through intensive industry-led internships, international labs, and technical mi
 
 My Technical Toolkit
 
-- **Industrial Automation & PLC Control:** Ladder Logic (LD), IEC 61131-3, SCADA / HMI Integration, I/O Mapping, Analogue Scaling (4–20 mA / 0–10 V), Functional Safety (ISO 13849-1), Cause-and-Effect Matrix (CEM), FDS & FAT Verification.
-- **Embedded Systems & Hardware:** Arduino Uno, Microcontrollers (PIC), Sensor Interfacing, Real-Time Control Loops, Circuit Simulation (Proteus ISIS).
+- **Hardware & Embedded Systems:** PLC, PIC Microcontroller, Arduino Uno, Microprocessor Architecture, Hardware-Software 
+Interfacing, Control Systems, Industrial Automation, Proteus Simulation, MPLAB IDE. 
 - **Programming & Industrial Languages:** Embedded C, Python, SQL, Assembly Language.
 - **AI, Computer Vision & Deep Learning:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, YOLO, NLP & Sentiment Analysis.
 - **Data Engineering & Analytics:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Tableau.
